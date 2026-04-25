@@ -1,0 +1,6 @@
+print("WELCOME TO JEDIDIAH AGE CALCULATOR PROGRAMM")
+Name =(input("USER NAME"))
+Year=int(input("WHAT YEAR WOULD YOU LIKE TO CHECK FOR"))
+Dob=int(input("INPUT THE DATE OF BIRTH YOU WOULD LIKE TO USE"))
+Result=(Year-Dob)
+print("HELLO",Name,"YOU WILL BE",Result,"IN THE YEAR",Year)
